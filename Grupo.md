@@ -16,4 +16,4 @@ Sou estudante em Ciência da Computação.
 
 Id.Mack.: 31930824
 
-Estudante de Ciência da Computação, 20 anos. Estagiario no ITAU
+Estudante de Ciência da Computação, 20 anos. Estagiário no ITAU
