@@ -17,3 +17,9 @@ Sou estudante em Ciência da Computação.
 Id.Mack.: 31930824
 
 Estudante de Ciência da Computação, 20 anos. Estagiário no ITAU
+
+**Gabriela Lopes Francisco**:
+
+Id.Mack.: 31744591
+
+Estudante de Ciência da Computação, 22 anos.
