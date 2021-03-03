@@ -6,6 +6,8 @@ Nosso projeto consiste em um brechó online que servira de intermediador entre v
 
 atores:
 
-comprador
-vendedor
+comprador  
+
+vendedor  
+
 administrador
