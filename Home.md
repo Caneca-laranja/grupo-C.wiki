@@ -9,15 +9,12 @@ atores:
 comprador  
 - pagar
 - buscar produto  
-- pedir reembolso  
+- colocar produto no carrinho de compras 
 
-vendedor  
-- colocar o produto para anúncio  
-- enviar produto  
-
-administrador  
+loja 
 - analisar pedidos (pagamento)
-- analisar pedidos de reembolso
+- colocar o produto para anúncio  
+- enviar produto 
 
 entregador
 - enviar código de rastreamento
