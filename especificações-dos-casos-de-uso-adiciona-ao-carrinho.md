@@ -24,7 +24,7 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 
 |  |  |
 |---|---|
-| Nome | Cliente escolhe a roupa |
+| Nome | Cliente adiciona ao carrinho |
 | Atores | Cliente |
 | Resumo | cliente escolhe o produto para colocá-lo no carrinho de compras |
 | Complexidade | Baixa |
