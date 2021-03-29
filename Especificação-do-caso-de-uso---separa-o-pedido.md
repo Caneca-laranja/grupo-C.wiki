@@ -16,7 +16,7 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 |---|---|
 | Nome | Separa o pedido |
 | **Ator** | Sistema |
-| **Resumo** | O sistema separa os produtos que o cliente escolheu para futuramente enviar  |
+| **Resumo** | O sistema separa os produtos que o cliente escolheu nesse pedido  |
 | **Complexidade** | Baixa |
 | **Regras de negócio** | 
 | **Pré-condições** | Sistema confirma o pagamento |
@@ -26,5 +26,5 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 **Fluxo principal**
 | Sistema |
 |-----| 
-|1- O sistema verifica quais produtos o cliente comprou|	
-|2- O sistema já deixa separado para futuramente enviar para a transportadora |
+|1- O sistema verifica quais são os produtos o cliente pediu|	
+|2- O sistema deixa separado para futuramente enviar para a transportadora |
