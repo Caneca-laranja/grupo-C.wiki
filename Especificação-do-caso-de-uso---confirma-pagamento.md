@@ -1,5 +1,7 @@
-** Especificação do caso de uso - confirma pagamento **
+**Especificação do caso de uso - confirma pagamento**
+
 <br>
+
 | Data | Descrição | Autor | 
 |-----| --------- | --------- |
 |25/03|	Especificação de cenário| Gabriela Lopes Francisco |
