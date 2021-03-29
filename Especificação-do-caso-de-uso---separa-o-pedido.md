@@ -19,7 +19,7 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 | **Resumo** | O sistema separa os produtos que o cliente escolheu nesse pedido  |
 | **Complexidade** | Baixa |
 | **Pré-condições** | Sistema confirma o pagamento |
-| **Pós-Condições** | Emitir nota fiscal |
+| **Pós-Condições** | Sistema emite a nota fiscal |
 <br>
 
 **Fluxo principal**
