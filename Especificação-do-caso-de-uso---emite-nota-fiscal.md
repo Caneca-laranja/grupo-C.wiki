@@ -27,3 +27,4 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 |-----| 
 |1- O sistema verifica os produtos que foram separados|	
 |2- O sistema emite a nota fiscal com todos os produtos |
+|3- O sistema envia a nota fiscal para o cliente por e-mail|
