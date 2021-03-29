@@ -27,4 +27,4 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 | Sistema |
 |-----| 
 |1- O sistema verifica quais produtos o cliente comprou|	
-|2- O sistema ja deixa separado para futuramente enviar para a transportadora |
+|2- O sistema já deixa separado para futuramente enviar para a transportadora |
