@@ -18,7 +18,6 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 | **Ator** | Sistema |
 | **Resumo** | O sistema separa os produtos que o cliente escolheu nesse pedido  |
 | **Complexidade** | Baixa |
-| **Regras de negócio** | 
 | **Pré-condições** | Sistema confirma o pagamento |
 | **Pós-Condições** | Emitir nota fiscal |
 <br>
