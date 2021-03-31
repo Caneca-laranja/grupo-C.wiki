@@ -15,16 +15,16 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 |  |  |
 |---|---|
 | Nome | Emite nota fiscal |
-| **Ator** | Sistema |
-| **Resumo** | O sistema emite a nota fiscal do pedido realizado pelo cliente |
+| **Ator** | Loja |
+| **Resumo** | A loja emite a nota fiscal do pedido realizado pelo cliente |
 | **Complexidade** | Baixa |
 | **Pré-condições** | Separar o pedido do cliente |
 | **Pós-Condições** | Enviar encomenda para a transportadora |
 <br>
 
 **Fluxo principal**
-| Sistema |
+| Loja |
 |-----| 
-|1- O sistema verifica os produtos que foram separados|	
-|2- O sistema emite a nota fiscal com todos os produtos |
-|3- O sistema envia a nota fiscal para o cliente por e-mail|
+|1- A loja verifica os produtos que foram separados|	
+|2- A loja emite a nota fiscal com todos os produtos |
+|3- A loja envia a nota fiscal para o cliente por e-mail|
