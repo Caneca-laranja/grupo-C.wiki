@@ -15,7 +15,7 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 |  |  |
 |---|---|
 | Nome | Confirma o pagamento |
-| **Ator** | Sistema |
+| **Ator** | Loja |
 | **Resumo** | O sistema recebe o pagamento e informa ao cliente |
 | **Complexidade** | Baixa |
 | **Pré-condições** | Cliente realizar o pagamento |
@@ -25,5 +25,5 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 **Fluxo principal**
 | Sistema |
 |-----| 
-|1- O sistema verifica se recebeu corretamente o valor do produto|	
-|2- O sistema avisa ao cliente que recebeu o pagamento |
+|1- A loja verifica se recebeu corretamente o valor do produto|	
+|2- A loja avisa ao cliente que recebeu o pagamento |
