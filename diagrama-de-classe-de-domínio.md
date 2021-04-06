@@ -16,22 +16,30 @@ Cliente- comprador, público-alvo do produto.
 |Estado | estado onde será entregue o pedido |
 |cidade |cidade onde será entregue o pedido|  
 <br >
-Transportadora- companhia de transporte de pacotes (ex: SEDEX). enviaria os produto até o cliente.  
-|tabela da transportadora| definições|
+Transportadora- companhia de transporte de pacotes (ex: SEDEX). enviaria os produto até o cliente. 
+<br >  
+   
+| tabela da transportadora | definições |
 |---|---|
 |IdTransportadora| identificação da transportadora no banco de dados |
 |CódigoDeRastreio| código dado pelas empresas de transporte, serve para rastrear a localização do pedido | 
 |PegarIdPedido() | Pega o Id do pedido |
 <br >
 pedido- pedido feito pelo cliente, mostra os produtos escolhidos e o preço.  
+<br >  
+    
 |Tabela do pedido| definições|
 |---|---|
-| IdDoPedido | identificação do pedido no banco de dados|
+| IdDoPedido | identificação do pedido no banco de dados |
 |QuantidadeDoProduto| quantidade total de produtos|
 |ValorTotal| valor total de tudo|
-|SomarValoresDosProdutos()| soma o valor total dos produtos|  
-<br >
-produto- objeto, no caso de nossa empresa seriam as roupas a serem vendidas.  
+|SomarValoresDosProdutos()| soma o valor total dos produtos|    
+
+<br >  
+
+produto- objeto, no caso de nossa empresa seriam as roupas a serem vendidas.   
+<br >  
+ 
 |tabela do produto|definições|
 |---|---|
 |IdDoProduto| identificação do produto no banco de dados|
@@ -39,8 +47,11 @@ produto- objeto, no caso de nossa empresa seriam as roupas a serem vendidas.
 |Descrição |descrição do produto|
 |PreçoTotalDoProduto| preço do produto total|
 |NomeDoProduto|nome do produto|  
-<br >
-pagamento- tipo de pagamento, valor devido e data. Basicamente informações do pagamento.  
+<br >  
+
+pagamento- tipo de pagamento, valor devido e data. Basicamente informações do pagamento.    
+<br >  
+
 |tabela do pagamento|definições|
 |---|---|
 |IdDoPagamento|indetificação do pagamento no banco de dados|
