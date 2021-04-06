@@ -2,8 +2,8 @@
   
   
 **DICIONÁRIO** 
-Cliente- comprador, público-alvo do produto.
-Transportadora- companhia de transporte de pacotes (ex: SEDEX). enviaria os produto até o cliente.
-pedido- pedido feito pelo cliente, mostra os produtos escolhidos e o preço.
-produto- objeto, no caso de nossa empresa seriam as roupas a serem vendidas.
-pagamento- tipo de pagamento, valor devido e data. Basicamente informações do pagamento.
+Cliente- comprador, público-alvo do produto.  
+Transportadora- companhia de transporte de pacotes (ex: SEDEX). enviaria os produto até o cliente.  
+pedido- pedido feito pelo cliente, mostra os produtos escolhidos e o preço.  
+produto- objeto, no caso de nossa empresa seriam as roupas a serem vendidas.  
+pagamento- tipo de pagamento, valor devido e data. Basicamente informações do pagamento.  
