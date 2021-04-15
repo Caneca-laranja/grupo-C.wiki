@@ -22,7 +22,6 @@ software  <br >
 4-	Loja recebe notificação de pagamento  <br >
 5-	Loja emite e envia nota fiscal  <br >
 6-	Loja atualiza estoque  <br >
-7-	Entregadora envia código de rastreio para a loja  <br >
-8-	Loja disponibiliza o código de rastreio para o cliente  <br >
-9-	Fim  <br >
+7-	Entregadora envia código de rastreio para o cliente via software  <br >
+8-	Fim  <br >
 
