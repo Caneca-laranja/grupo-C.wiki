@@ -13,7 +13,8 @@ Compra de produto
 8-	Loja disponibiliza o código de rastreio para o cliente <br > 
 9-	Entregadora entrega pacote  <br >
 10-	Cliente recebe pacote  <br >
-11-	Fim  <br >
+11-     Transportadora envia mensagem dizendo que entregou<br >
+12-	Fim  <br >
 <br >
 software  <br >
 1-	coloca no carrinho  <br >
@@ -23,5 +24,6 @@ software  <br >
 5-	Loja emite e envia nota fiscal  <br >
 6-	Loja atualiza estoque  <br >
 7-	Entregadora envia código de rastreio para o cliente via software  <br >
-8-	Fim  <br >
+8-      Transportadora envia mensagem dizendo que entregou<br >
+9-	Fim  <br >
 
