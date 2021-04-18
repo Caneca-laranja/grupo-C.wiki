@@ -7,6 +7,7 @@ especificação do caso de uso- Realiza compra
 | data | versão | descrição | autor |
 |---|---|---|---|
 | 25/03 | 1.0 | especificação de cenário | Karina Yukie Hashimoto |
+| 18/03 | 1.1 | especificação de cenário | Karina Yukie Hashimoto |
 
 <br > <br >
 **Objetivo do documento**  
@@ -37,8 +38,8 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 
 | Ator | Sistema |
 |---|---|
-|1. Cliente decide comprar <br >2.cliente vai até a pagina do carrinho clica para comprar |3.sistema pede dados do cartão (número do cartão, data de vencimento, <br >nome da pessoa registrada no cartão, código de segurança e dados do<br > cliente (endereço, CEP, número da casa e se é apartamento ou não)|
-|4. cliente confirma pagamento |5.sistema verifica dados fornecidos e envia ao banco para confirmar <br >6.envia mensagem de pagamento efetuado|
+|1. Cliente decide comprar <br >2.cliente vai até a pagina do carrinho clica para comprar <br >3.cliente escolhe método de pagamento |4.sistema pede dados do cartão (número do cartão, data de vencimento, <br >nome da pessoa registrada no cartão, código de segurança e dados do<br > cliente (endereço, CEP, número da casa e se é apartamento ou não)|
+|5. cliente confirma pagamento |6.sistema verifica dados fornecidos e envia ao banco para confirmar <br >7.envia mensagem de pagamento efetuado|
 
 **fluxos secundários**  
 
@@ -47,4 +48,4 @@ fluxo secundário - dados recusados- passo 5
 
 |Ator | Sistema |
 |---|---|
-| |5.sistema identifica falha nas informações <br >6. sistema envia uma mensagem de erro ao cliente e pede os dados novamente|
+| |6.sistema identifica falha nas informações <br >7. sistema envia uma mensagem de erro ao cliente e pede os dados novamente|
