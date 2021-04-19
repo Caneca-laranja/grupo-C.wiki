@@ -44,10 +44,13 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 **fluxos secundários**  
 
 <br >
-fluxo secundário - escolhe boleto - passo 3
-|Ator | Sistema |
-|---|---|
-|3. cliente escolhe boleto|4.sistema envia boleto de pagamento|
+fluxo secundário - escolhe boleto - passo 3  
+<br >  
+
+| Ator | Sistema |  
+|---|---|    
+|3. cliente escolhe boleto|4.sistema envia boleto de pagamento|    
+
 <br >
 fluxo secundário - dados recusados- passo 5
 
