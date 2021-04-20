@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/813817596683616320/833805459500695601/ClassDiagram1.jpg?width=766&height=586)
+![](https://media.discordapp.net/attachments/813817596683616320/834031705643024414/ClassDiagram1.jpg?width=766&height=586)
   
 **DICIONÁRIO**   
 Cliente- comprador, público-alvo do produto.  
