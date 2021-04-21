@@ -4,7 +4,6 @@
 Cliente- comprador, público-alvo do produto.  
 | tabela do cliente | definições |
 |---|---|
-|idCliente| identidade do cliente no banco de dados |
 | Login | login do perfil do cliente (login do cliente) |
 | Senha | Senha do perfil do cliente (senha do cliente) |
 |CPF| Cadastro de pessoa física, serve para comprovar a identidade da pessoa|
@@ -21,7 +20,7 @@ Transportadora- companhia de transporte de pacotes (ex: SEDEX). enviaria os prod
    
 | tabela da transportadora | definições |
 |---|---|
-|IdTransportadora| identificação da transportadora no banco de dados |
+|NomeDaTransportadora| nome da transportadora |
 |CódigoDeRastreio| código dado pelas empresas de transporte, serve para rastrear a localização do pedido | 
 |PegarIdPedido() | Pega o Id do pedido |
 <br >
@@ -30,22 +29,26 @@ pedido- pedido feito pelo cliente, mostra os produtos escolhidos e o preço.
     
 |Tabela do pedido| definições|
 |---|---|
-| IdDoPedido | identificação do pedido no banco de dados |
 |QuantidadeDoProduto| quantidade total de produtos|
 |ValorTotal| valor total de tudo|
 |SomarValoresDosProdutos()| soma o valor total dos produtos|    
 
 <br >  
+qtd_item - quantidade por item
+
+|tabela de pedido| definições|
+|---|---|
+|Quantidade| quantidade do produto|
+|ValorQuanti| valor (preço unitário x quantidade pedida)
+
 
 produto- objeto, no caso de nossa empresa seriam as roupas a serem vendidas.   
 <br >  
  
 |tabela do produto|definições|
 |---|---|
-|IdDoProduto| identificação do produto no banco de dados|
 |PreçoPorUnidade| preço do produto por unidade|
 |Descrição |descrição do produto|
-|PreçoTotalDoProduto| preço do produto total|
 |NomeDoProduto|nome do produto|  
 <br >  
 
