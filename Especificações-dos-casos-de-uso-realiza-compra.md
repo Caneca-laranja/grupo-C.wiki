@@ -38,8 +38,8 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 
 | Ator | Sistema |
 |---|---|
-|1. Cliente decide comprar <br >2.cliente vai até a pagina do carrinho clica para comprar <br >3.cliente escolhe método de pagamento (cartão) |4.sistema pede dados do cartão (número do cartão, data <br >de vencimento, nome da pessoa registrada no cartão, código <br >de segurança e dados do cliente (endereço , CEP, número da<br > casa e se é apartamento ou não)|
-|5. cliente confirma pagamento |6.sistema verifica dados fornecidos e envia ao banco para confirmar <br >7.envia mensagem de pagamento efetuado|
+|1.cliente vai até a pagina do carrinho clica para comprar <br >2.cliente escolhe método de pagamento (cartão) |3.sistema pede dados do cartão (número do cartão, data <br >de vencimento, nome da pessoa registrada no cartão, código <br >de segurança e dados do cliente (endereço , CEP, número da<br > casa e se é apartamento ou não)|
+|4. cliente confirma pagamento |5.sistema verifica dados fornecidos e envia ao banco para confirmar <br >6.envia mensagem de pagamento efetuado|
 
 **fluxos secundários**  
 
@@ -49,11 +49,11 @@ fluxo secundário - escolhe boleto - passo 3
 
 | Ator | Sistema |  
 |---|---|    
-|3. cliente escolhe boleto|4.sistema envia boleto de pagamento|    
+|2. cliente escolhe boleto|3.sistema envia boleto de pagamento|    
 
 <br >
 fluxo secundário - dados recusados- passo 5
 
 |Ator | Sistema |
 |---|---|
-| |6.sistema identifica falha nas informações <br >7. sistema envia uma mensagem de erro ao cliente e pede os dados novamente|
+| |5.sistema identifica falha nas informações <br >6. sistema envia uma mensagem de erro ao cliente e pede os dados novamente|
