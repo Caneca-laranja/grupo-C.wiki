@@ -38,7 +38,7 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 
 | Ator | Sistema |
 |---|---|
-|1.cliente vai até a pagina do carrinho <br >2.cliente clica para comprar <br >3.cliente escolhe método de pagamento (cartão) |4.sistema pede dados do cartão (número do cartão, data <br >de vencimento, nome da pessoa registrada no cartão, código <br >de segurança e dados do cliente como endereço , CEP, número da<br > casa e se é apartamento ou não|
+|1.cliente vai até a pagina do carrinho <br >2.cliente clica para comprar <br >3.cliente escolhe método de pagamento (cartão) |4.sistema pede dados do cartão (número do cartão, data <br >de vencimento, nome da pessoa registrada no cartão, código <br >de segurança e dados do cliente como endereço , CEP, número da<br > casa e se é apartamento ou não, estado e cidade|
 |5. cliente confirma pagamento |6.sistema verifica dados fornecidos e envia ao banco para confirmar <br >7.envia mensagem de pagamento efetuado|
 
 **fluxos secundários**  
