@@ -1,4 +1,4 @@
-**Especificação do caso de uso - Transportadora recebe encomenda**
+**Especificação do caso de uso - Gerar código de rastreio**
 
 <br> 
 
@@ -14,16 +14,16 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 
 |  |  |
 |---|---|
-| Nome | Transportadora recebe encomenda |
-| **Ator** | Transportadora e loja |
-| **Resumo** |Transportadora recebe a encomenda |
+| Nome | Gerar código de rastreio |
+| **Ator** | Transportadora |
+| **Resumo** |Transportadora gera o código de rastreio |
 | **Complexidade** | Baixa |
 | **Pré-condições** | loja ter enviado a encomenda |
-| **Pós-Condições** | Avisar o cliente o código de rastreio |
+| **Pós-Condições** | Avisar o cliente o código de rastreio e previsão de entrega |
 <br>
 
 **Fluxo principal**
 | Loja |
 |-----| 
 |1- Localiza encomenda recebida.|	
-|2- A transportadora separa para envio. |
+|2- Envia mensagem para o cliente com o código de rastreio e previsão de entrega. |
