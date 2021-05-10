@@ -1,4 +1,4 @@
-**Especificação do caso de uso - Loja envia encomenda**
+**Especificação do caso de uso - Emite nota fiscal**
 
 <br> 
 
@@ -14,16 +14,16 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 
 |  |  |
 |---|---|
-| Nome | Loja envia encomenda |
+| Nome | Emite nota fiscal |
 | **Ator** | Loja  |
-| **Resumo** | Sistema localiza a encomenda e envia para a transportadora |
+| **Resumo** | Sistema gera a nota fiscal do cliente |
 | **Complexidade** | Baixa |
 | **Pré-condições** | Cliente ter o confirmado o pagamento |
-| **Pós-Condições** | Avisar o cliente que a encomenda foi enviada para a transportadora |
+| **Pós-Condições** | Enviar a nota fiscal para o cliente |
 <br>
 
 **Fluxo principal**
 | Loja |
 |-----| 
-|1- Loja localiza a encomenda do cliente e encaixota.|	
-|2- Loja envia para a transportadora |
+|1- Loja confirma pagamento.|	
+|2- Loja envia nota fiscal para o cliente |
