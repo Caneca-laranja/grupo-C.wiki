@@ -14,16 +14,16 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 
 |  |  |
 |---|---|
-| Nome | Emite nota fiscal |
+| Nome | Atualiza estoque |
 | **Ator** | Loja  |
-| **Resumo** | Sistema gera a nota fiscal do cliente |
+| **Resumo** | Sistema analisa pedido do cliente e muda o estoque conforme cada item do pedido |
 | **Complexidade** | Baixa |
 | **Pré-condições** | Cliente ter o confirmado o pagamento |
-| **Pós-Condições** | Enviar a nota fiscal para o cliente |
+| **Pós-Condições** | Salva alterações do estoque |
 <br>
 
 **Fluxo principal**
 | Loja |
 |-----| 
-|1- Loja confirma pagamento.|	
-|2- Loja envia nota fiscal para o cliente |
+|1- Loja Analisa o pedido .|	
+|2- Loja Altera o estoque conforme o pedido. |
