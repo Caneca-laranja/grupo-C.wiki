@@ -6,7 +6,7 @@ especificação do caso de uso- adiciona ao carrinho
 
 | data | versão | descrição | autor |
 |---|---|---|---|
-| 24/03 | 1.0 | especificação de cenário | Karina Yukie Hashimoto |
+| 24/03 | 1.0 | especificação de cenário | Carlos Romar |
 
 <br > <br >
 **Objetivo do documento**  
