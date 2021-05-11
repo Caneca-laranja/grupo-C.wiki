@@ -54,10 +54,10 @@ fluxo secundário - escolhe boleto - passo 5
 |5. cliente escolhe boleto|6.sistema envia boleto de pagamento|    
 
 <br >
-fluxo secundário - checkbox não marcada- passo 5
-| Ator | Sistema |
-|---|---|
-|5. cliente não marca checkbox | 6. sistema pede para assinalar checkbox|
+fluxo secundário - checkbox não marcada- passo 5  
+| Ator | Sistema |  
+|---|---|  
+|5. cliente não marca checkbox | 6. sistema pede para assinalar checkbox|  
 
 <br >
 fluxo secundário - dados recusados- passo 8
