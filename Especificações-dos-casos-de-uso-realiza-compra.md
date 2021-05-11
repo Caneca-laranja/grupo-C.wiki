@@ -8,7 +8,7 @@ especificação do caso de uso- Realiza compra
 |---|---|---|---|
 | 25/03 | 1.0 | especificação de cenário | Karina Yukie Hashimoto |
 | 18/03 | 1.1 | especificação de cenário | Karina Yukie Hashimoto |
-
+| 11/05 | 1.2 | especificação de cenário | Karina Yukie Hashimoto |
 <br > <br >
 **Objetivo do documento**  
 
@@ -38,31 +38,22 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 
 | Ator | Sistema |
 |---|---|
-|1.cliente clica para efetuar compra| 2.sistema mostra página de compra|
-|3.cliente escolhe método de pagamento(cartão) e marca checkbox|4.sistema pede dados do cartão (número do cartão, data <br >de vencimento, nome da pessoa registrada no cartão, código <br >de segurança e dados do cliente como endereço , CEP, número da<br > casa e se é apartamento ou não, estado e cidade)|
-|5. cliente preenche o formulário e confirma pagamento |6.sistema verifica dados fornecidos e envia ao banco para confirmar e envia mensagem de pagamento efetuado|
+|1.cliente escolhe método de pagamento (cartão) e clica para efetuar compra| 2.sistema pede dados do cartão (número do cartão, data <br >de vencimento, nome da pessoa registrada no cartão, código <br >de segurança e dados do cliente como endereço , CEP, número da<br > casa e se é apartamento ou não, estado e cidade)|
+|3. cliente preenche o formulário e confirma pagamento |4.sistema verifica dados fornecidos e envia ao banco para confirmar e envia mensagem de pagamento efetuado|
 
 **fluxos secundários**  
 
 <br >
-fluxo secundário - escolhe boleto - passo 3
+fluxo secundário - escolhe boleto - passo 1
 <br >  
 
 | Ator | Sistema |  
 |---|---|    
-|3. cliente escolhe boleto|4.sistema envia boleto de pagamento|    
-
-<br >
-fluxo secundário - checkbox não marcada- passo 3  
-
-| Ator | Sistema |    
-|---|---|    
-|3. cliente não marca checkbox | 4. sistema pede para assinalar checkbox|    
-
+|1. cliente escolhe boleto e clica para efetuar compra|2.sistema envia boleto de pagamento|    
   
 <br >
-fluxo secundário - dados recusados- passo 6
+fluxo secundário - dados recusados- passo 4
 
 |Ator | Sistema |
 |---|---|
-| |6.sistema identifica falha nas informações e envia uma mensagem de erro ao cliente e pede os dados novamente|
+| |4.sistema identifica falha nas informações e envia uma mensagem de erro ao cliente e pede os dados novamente|
