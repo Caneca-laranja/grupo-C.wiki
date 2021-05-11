@@ -38,7 +38,7 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 
 | Ator | Sistema |
 |---|---|
-|1.Cliente aperta o botão de colocar no carrinho |2. Sistema armazena o item escolhido <br > 3.sistema envia mensagem confirmando.|
+|1.Cliente aperta o botão de colocar no carrinho |2. Sistema armazena o item escolhido e envia mensagem confirmando.|
 
 
 
