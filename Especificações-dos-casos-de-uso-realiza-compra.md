@@ -29,7 +29,7 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 | Resumo | cliente efetua compra e pagamento dos itens que estão no carrinho |
 | Complexidade | Média |
 | Regras de negócio | RN1 - Toda a compra feita pelo cliente passa pelo carrinho de compras <br > RN2- O cliente deve estar usando a conta dele|
-| Pré-condições | Cliente decide comprar os itens que estão no carrinho |
+| Pré-condições | Cliente está na página do carrinho e decide comprar |
 | Pós-Condições | Cliente recebe mensagem de pagamento efetuado |
 | Pontos de inclusão | nenhum |
 | Pontos de exclusão | nenhum |
@@ -38,32 +38,31 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 
 | Ator | Sistema |
 |---|---|
-|1.cliente vai até a página do carrinho| 2.sistema mostra página do carrinho |
-|3.cliente clica para efetuar compra| 4.sistema mostra página de compra|
-|5.cliente escolhe método de pagamento(cartão) e marca checkbox|6.sistema pede dados do cartão (número do cartão, data <br >de vencimento, nome da pessoa registrada no cartão, código <br >de segurança e dados do cliente como endereço , CEP, número da<br > casa e se é apartamento ou não, estado e cidade)|
-|7. cliente preenche o formulário e confirma pagamento |8.sistema verifica dados fornecidos e envia ao banco para confirmar e envia mensagem de pagamento efetuado|
+|1.cliente clica para efetuar compra| 2.sistema mostra página de compra|
+|3.cliente escolhe método de pagamento(cartão) e marca checkbox|4.sistema pede dados do cartão (número do cartão, data <br >de vencimento, nome da pessoa registrada no cartão, código <br >de segurança e dados do cliente como endereço , CEP, número da<br > casa e se é apartamento ou não, estado e cidade)|
+|5. cliente preenche o formulário e confirma pagamento |6.sistema verifica dados fornecidos e envia ao banco para confirmar e envia mensagem de pagamento efetuado|
 
 **fluxos secundários**  
 
 <br >
-fluxo secundário - escolhe boleto - passo 5  
+fluxo secundário - escolhe boleto - passo 3
 <br >  
 
 | Ator | Sistema |  
 |---|---|    
-|5. cliente escolhe boleto|6.sistema envia boleto de pagamento|    
+|3. cliente escolhe boleto|4.sistema envia boleto de pagamento|    
 
 <br >
-fluxo secundário - checkbox não marcada- passo 5  
+fluxo secundário - checkbox não marcada- passo 3  
 
 | Ator | Sistema |    
 |---|---|    
-|5. cliente não marca checkbox | 6. sistema pede para assinalar checkbox|    
+|3. cliente não marca checkbox | 4. sistema pede para assinalar checkbox|    
 
   
 <br >
-fluxo secundário - dados recusados- passo 8
+fluxo secundário - dados recusados- passo 6
 
 |Ator | Sistema |
 |---|---|
-| |8.sistema identifica falha nas informações e envia uma mensagem de erro ao cliente e pede os dados novamente|
+| |6.sistema identifica falha nas informações e envia uma mensagem de erro ao cliente e pede os dados novamente|
