@@ -9,7 +9,8 @@ especificação do caso de uso- Realiza compra
 | 25/03 | 1.0 | especificação de cenário | Karina Yukie Hashimoto |
 | 18/03 | 1.1 | especificação de cenário | Karina Yukie Hashimoto |
 | 11/05 | 1.2 | especificação de cenário | Karina Yukie Hashimoto |
-| 24/05 | 1.3 | especificação de cenário | Karina Yukie Hashimoto |
+| 24/05 | 1.3 | especificação de cenário | Karina Yukie Hashimoto |  
+
 <br > <br >
 
 **Objetivo do documento**  
