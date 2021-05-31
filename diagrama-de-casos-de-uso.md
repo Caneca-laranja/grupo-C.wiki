@@ -1,1 +1,1 @@
-![CasoDeUso](https://user-images.githubusercontent.com/15694086/115160575-57d01200-a06f-11eb-8c9f-9cee7de105b0.PNG)
+![](https://media.discordapp.net/attachments/841344334716207115/848767603568410624/UseCaseDiagram1.jpg)
