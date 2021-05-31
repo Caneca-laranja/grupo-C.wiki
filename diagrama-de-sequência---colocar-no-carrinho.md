@@ -3,4 +3,4 @@
   
 
 **FINAL**  
-![SequenceDiagram1](https://user-images.githubusercontent.com/15694086/120233456-3779a280-c22c-11eb-9a1f-0859d5206999.png)
+![image](https://user-images.githubusercontent.com/15694086/120233531-65f77d80-c22c-11eb-9a25-b36d50f50901.png)
