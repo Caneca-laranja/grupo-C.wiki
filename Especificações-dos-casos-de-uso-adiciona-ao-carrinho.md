@@ -39,7 +39,7 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 | Ator | Sistema |
 |---|---|
 |1.Cliente seleciona um item |2. Sistema direciona para a página do produto.|
-|3.Cliente clica no botão adicionar o carri  |4. Sistema adiciona produto ao carrinho e exibe mensagem de confimação.|
+|3.Cliente clica no botão adicionar o carrinho  |4. Sistema adiciona produto ao carrinho e exibe mensagem de confimação.|
 
 
 
