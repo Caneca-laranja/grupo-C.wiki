@@ -25,5 +25,5 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 **Fluxo principal**
 | Ator | Sistema |
 |-----|-----| 
-|1- A loja verifica se recebeu corretamente o valor do produto|	
-|2- A loja avisa ao cliente que recebeu o pagamento |
+|1- Cliente selecionar  método de pagamento desejado|3- A loja verifica se recebeu corretamente o valor do produto|	
+|2-Cliente pagar o valor total do produto|4- A loja avisa ao cliente que recebeu o pagamento |
