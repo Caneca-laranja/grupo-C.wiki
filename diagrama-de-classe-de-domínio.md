@@ -22,24 +22,30 @@ Transportadora- companhia de transporte de pacotes (ex: SEDEX). enviaria os prod
 |---|---|
 |NomeDaTransportadora| nome da transportadora |
 |CódigoDeRastreio| código dado pelas empresas de transporte, serve para rastrear a localização do pedido | 
-|PegarIdPedido() | Pega o Id do pedido |
 <br >
-pedido- pedido feito pelo cliente, mostra os produtos escolhidos e o preço.  
+carrinho- carrinho de compras do cliente. Mostra os produtos escolhidos e o preço.  
 <br >  
     
-|Tabela do pedido| definições|
+|Tabela do carrinho| definições|
 |---|---|
 |QuantidadeDoProduto| quantidade total de produtos|
 |ValorTotal| valor total de tudo|
-|SomarValoresDosProdutos()| soma o valor total dos produtos|    
+ <br >
+pedido- pedido feito pelo cliente.    
+<br >  
+
+|Tabela de pedido| definições|
+|---|---|  
+|CódigoDoPedido| código do pedido|  
+<br >
 
 <br >  
 qtd_item - quantidade por item
 
-|tabela de pedido| definições|
+|tabela de qtd_item| definições|  
 |---|---|
 |Quantidade| quantidade do produto|
-|ValorQuanti| valor (preço unitário x quantidade pedida)
+|ValorQuanti| valor (preço unitário x quantidade pedida)|
 
 
 produto- objeto, no caso de nossa empresa seriam as roupas a serem vendidas.   
@@ -57,7 +63,6 @@ pagamento- tipo de pagamento, valor devido e data. Basicamente informações do 
 
 |tabela do pagamento|definições|
 |---|---|
-|IdDoPagamento|indetificação do pagamento no banco de dados|
 |TipoDePagamento| Como o pagamento será realizado (cartão, boleto)
 |DataDoPagamento| data de quando foi realizada o pagamento|
 |ValorDoPagamento|valor do pagamento|
