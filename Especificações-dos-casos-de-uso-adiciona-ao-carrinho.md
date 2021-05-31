@@ -29,7 +29,7 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 | Resumo | cliente escolhe o produto para colocá-lo no carrinho de compras |
 | Complexidade | Baixa |
 | Regras de negócio | RN1 - Toda a compra feita pelo cliente passa pelo carrinho de compras <br > RN2- O cliente deve estar usando a conta dele|
-| Pré-condições | Cliente seleciona um produto |
+| Pré-condições | Cliente deve estar logado em sua conta|
 | Pós-Condições | Produto armazenado no carrinho |
 | Pontos de inclusão | nenhum |
 | Pontos de exclusão | nenhum |
@@ -38,8 +38,8 @@ local que guarda os produtos que o cliente escolheu (marcou), eles então poder�
 
 | Ator | Sistema |
 |---|---|
-|1.Cliente aperta o botão de colocar no carrinho |2. Sistema armazena o item escolhido, recalcula o preço total do carrinho e envia mensagem confirmando.|
-
+|1.Cliente seleciona um item |2. Sistema direciona para a página do produto.|
+|3.Cliente clica no botão adicionar o carri  |4. Sistema adiciona produto ao carrinho e exibe mensagem de confimação.|
 
 
 
