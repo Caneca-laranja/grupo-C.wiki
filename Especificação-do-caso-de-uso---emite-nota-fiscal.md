@@ -23,8 +23,8 @@ Este documento identifica e descreve os requisitos do projeto do grupo C.
 <br>
 
 **Fluxo principal**
-| Loja |
-|-----| 
-|1- A loja verifica os produtos que foram separados|	
-|2- A loja emite a nota fiscal com todos os produtos |
-|3- A loja envia a nota fiscal para o cliente por e-mail|
+| Sistema | Loja |
+|-----|-----|  
+|1- Sistema verifica quais são os produtos do pedido|3- A loja verifica os produtos que foram separados|	
+|2- Sistema verifica se o pagamento do pedido foi confirmado|4- A loja emite a nota fiscal com todos os produtos |
+| |5- A loja envia a nota fiscal para o cliente por e-mail|
