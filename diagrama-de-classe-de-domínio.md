@@ -1,7 +1,7 @@
-![](https://media.discordapp.net/attachments/841344334716207115/849085434373996554/ClassDiagram1.jpg?width=859&height=586)
+![](https://media.discordapp.net/attachments/841344334716207115/849100024423776296/ClassDiagram1.jpg?width=859&height=586)
 **DICIONÁRIO**   
-Cliente- comprador, público-alvo do produto.  
-| tabela do cliente | definições |
+conta_do_cliente- comprador, público-alvo do produto.  
+| tabela da conta_do_cliente | definições |
 |---|---|
 | Login | login do perfil do cliente (login do cliente) |
 | Senha | Senha do perfil do cliente (senha do cliente) |
