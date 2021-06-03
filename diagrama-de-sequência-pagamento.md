@@ -2,4 +2,4 @@
 ![](https://media.discordapp.net/attachments/841344334716207115/846871025589157938/pagamento.jpg)
   
 **FINAL**  
-![](https://media.discordapp.net/attachments/841344334716207115/849101343876055080/SequenceDiagram1.jpg?width=1176&height=586)
+![](https://media.discordapp.net/attachments/813817596683616320/850114849278394368/SequenceDiagram1.jpg?width=1364&height=586)
