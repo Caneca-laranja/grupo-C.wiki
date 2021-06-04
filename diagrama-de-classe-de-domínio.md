@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/841344334716207115/849100024423776296/ClassDiagram1.jpg?width=859&height=586)
+![](https://media.discordapp.net/attachments/813817596683616320/850198950497222676/ClassDiagram1.jpg?width=921&height=587)
 **DICIONÁRIO**   
 conta_do_cliente- comprador, público-alvo do produto.  
 | tabela da conta_do_cliente | definições |
@@ -55,6 +55,7 @@ produto- objeto, no caso de nossa empresa seriam as roupas a serem vendidas.
 |PreçoPorUnidade| preço do produto por unidade|
 |Descrição |descrição do produto|
 |NomeDoProduto|nome do produto|  
+|CódigoProduto |código do produto|
 <br >  
 
 pagamento- tipo de pagamento, valor devido e data. Basicamente informações do pagamento.    
